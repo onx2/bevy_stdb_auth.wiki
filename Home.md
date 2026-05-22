@@ -1,0 +1,1 @@
+Welcome to the bevy_stdb_auth wiki!
